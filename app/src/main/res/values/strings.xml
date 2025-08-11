@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">UsersRegistrator</string>
+    <string name="btnBackStr">Button back</string>
+    <string name="btnProfileStr">Button profile</string>
+    <string name="mainTitle">Регистрация</string>
+    <string name="nameFieldStr">Ввод имени</string>
+    <string name="emailFieldStr">Ввод почтового адреса</string>
+    <string name="loginFieldStr">Ввод логина</string>
+    <string name="passwordFieldStr">Ввод пароля</string>
+    <string name="akkStr">Есть аккаунт</string>
+    <string name="saveStr">Сохранить</string>
+</resources>
